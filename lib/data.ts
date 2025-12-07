@@ -14,7 +14,7 @@ export const projects: Project[] = [
     description: "This system is to digitize and secure the flow of physical documents within the organization. The system ensures strict sequencing in document handover, real-time tracking, and optional digital uploads, enhancing accountability and traceability.",
     tags: ["Laravel", "JavaScript", "Bootstrap", "PostgreSQL", "Docker"],
     link: "#",
-    github: "https://github.com/yourusername/project-alpha",
+    github: "https://gitlab.telkom.co.id/farid-arifiyanto/dock-track",
     images: [
         "/projects/dock-track-logo.png",
         "/projects/dock-track-login.png",
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     description: "Web-based Expedition System designed to streamline operational activities for employees.  Implemented core modules for tracking expedition, data management as well with finance management",
     tags: ["Laravel", "JavaScript", "Bootstrap", "Tailwind CSS","MySQL"],
     link: "#",
-    github: "https://github.com/yourusername/project-beta",
+    github: "#",
     images: [
         "/projects/exp-sys-logo.png",
         "/projects/exp-sys-dashboard.png",
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     description: "Responsive web app for task management. In this system, users can create, edit, and delete tasks. The app features a clean UI and overview section for easy task organization.",
     tags: ["Node.JS", "Next.JS", "React", "Tailwind CSS","SQLite"],
     link: "#",
-    github: "https://github.com/yourusername/project-gamma",
+    github: "https://github.com/aryaka18/ToDo-Tracker-App.git",
     images: [
       "projects/to-do-logo.png",
       "projects/to-do-dashboard.png",
