@@ -113,7 +113,7 @@ export default function Projects() {
                 <div className="p-6">
                   <div className="flex justify-between items-start mb-2">
                     <h3 className="text-xl font-bold">{project.title}</h3>
-                    <div className="flex gap-2">
+                    {/* <div className="flex gap-2">
                       {project.github && (
                         <a 
                           href={project.github}
@@ -136,7 +136,7 @@ export default function Projects() {
                       >
                         <ExternalLink size={20} />
                       </a>
-                    </div>
+                    </div> */}
                   </div>
                   
                   <h4 className='font-medium text-gray-600 mb-4'>{project.place}</h4>
