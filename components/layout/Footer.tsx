@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="border-t border-gray-200 py-12 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-gray-600">
+          <p className="text-gray-600 text-[10px] md:text-sm lg:text-base">
             © {currentYear} {personalInfo.name}. All rights reserved.
           </p>
           <div className="flex gap-6">
